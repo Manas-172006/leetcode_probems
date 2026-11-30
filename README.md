@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Manas-172006/leetcode_probems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Manas-172006/leetcode_probems/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Manas-172006/leetcode_probems/tree/master/0076-minimum-window-substring) |
+| [0125-valid-palindrome](https://github.com/Manas-172006/leetcode_probems/tree/master/0125-valid-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Manas-172006/leetcode_probems/tree/master/0424-longest-repeating-character-replacement) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Manas-172006/leetcode_probems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Manas-172006/leetcode_probems/tree/master/1021-remove-outermost-parentheses) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Manas-172006/leetcode_probems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/Manas-172006/leetcode_probems/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Manas-172006/leetcode_probems/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/Manas-172006/leetcode_probems/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/Manas-172006/leetcode_probems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Manas-172006/leetcode_probems/tree/master/0283-move-zeroes) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Manas-172006/leetcode_probems/tree/master/1385-find-the-distance-value-between-two-arrays) |
